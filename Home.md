@@ -29,3 +29,10 @@ The search UI should be built with this in mind, and offer a number of normalisa
 
 c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
 
+Concordance Views
+-----------------
+
+* [An example](https://twitter.com/ianmilligan1/status/418847681260163072)
+* [AntCont screenshots](http://www.antlab.sci.waseda.ac.jp/antconc_screenshots.html)
+    * [Alignments](http://www.antlab.sci.waseda.ac.jp/screenshots/antconc_win_7_1.png)
+    * [Barcodes](http://www.antlab.sci.waseda.ac.jp/screenshots/antconc_win_7_2.png)
