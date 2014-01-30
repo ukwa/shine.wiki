@@ -1,8 +1,20 @@
 Welcome to the shine wiki!
 
+Getting Started
+---------------
 
-Search UI
------------
+TBD: This should be fleshed out into a separate page:
+
+ * Checkout and build warc-discovery
+ * Spin up a test server as indiciated in warc-discovery/warc-solr-test-server
+ * Use the warc-indexer JAR to load test ARCs/WARCs into the server.
+ * Poke around in Solr built-in UI to check that worked.
+ * Then configure this project to point at the solr server
+ * play run
+ * example behaviour
+
+Ideas
+-----
 * OpenSearch support
 * Facets on left (done on LDWA)
 * Show number of results.
@@ -21,16 +33,15 @@ Search UI
 * Mouse-over provenance information in Wayback? Documentary context/annotations?
 * Implement using standard annotation tools?
 
-Norm
-----
+### Normalisation ###
+
 Just a note to address the awkward issue of normalisation of trends. When looking at formats, it was difficult to fully correct for the biases due to the way in which the collection changes size, i.e. a growing internet, versus changes/variations in crawling activity. The most reliable baseline I found was to compute trends relative to the number of HTML documents, but how best to correct for these biases is an open question, I think.
 
 The search UI should be built with this in mind, and offer a number of normalisation options, not just absolute or relative number of matches per year.
 
 c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
 
-Concordance Views
------------------
+### Concordance Views ###
 
 * [An example](https://twitter.com/ianmilligan1/status/418847681260163072)
 * [AntCont screenshots](http://www.antlab.sci.waseda.ac.jp/antconc_screenshots.html)
