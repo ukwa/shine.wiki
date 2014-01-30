@@ -14,8 +14,8 @@ Developing Shine
 
 This is a Play Framework application, largely written in Java.
 
-* [Getting Started]
-* [Specification]
+* [[Getting Started]]
+* [[Specification]]
 
 Getting Started
 ---------------
