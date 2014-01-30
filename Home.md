@@ -13,6 +13,17 @@ TBD: This should be fleshed out into a separate page:
  * play run
  * example behaviour
 
+Spec
+----
+
+### Normalisation ###
+
+Just a note to address the awkward issue of normalisation of trends. When looking at formats, it was difficult to fully correct for the biases due to the way in which the collection changes size, i.e. a growing internet, versus changes/variations in crawling activity. The most reliable baseline I found was to compute trends relative to the number of HTML documents, but how best to correct for these biases is an open question, I think.
+
+The search UI should be built with this in mind, and offer a number of normalisation options, not just absolute or relative number of matches per year.
+
+c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
+
 Ideas
 -----
 * OpenSearch support
@@ -32,14 +43,6 @@ Ideas
 * Normalise by number of requests? i.e. attempt to compensate for crawl config?
 * Mouse-over provenance information in Wayback? Documentary context/annotations?
 * Implement using standard annotation tools?
-
-### Normalisation ###
-
-Just a note to address the awkward issue of normalisation of trends. When looking at formats, it was difficult to fully correct for the biases due to the way in which the collection changes size, i.e. a growing internet, versus changes/variations in crawling activity. The most reliable baseline I found was to compute trends relative to the number of HTML documents, but how best to correct for these biases is an open question, I think.
-
-The search UI should be built with this in mind, and offer a number of normalisation options, not just absolute or relative number of matches per year.
-
-c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
 
 ### Concordance Views ###
 
