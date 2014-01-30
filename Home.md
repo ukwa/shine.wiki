@@ -9,6 +9,8 @@ Features
 * Trend Analysis UI (similar in spirit to the [Google Books NGram Viewer](https://books.google.com/ngrams)
 * TBA...
 
+See the [[Specification]] for more details.
+
 Developing Shine
 ----------------
 
