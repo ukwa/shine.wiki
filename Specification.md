@@ -26,12 +26,12 @@ Ideas
 * Boost matching homepages.
 * Number search results.
 * Collection should be a facet.
-* Advanced search UI, modelled on Google Advanced Search etc.
+* Advanced search UI, modelled on Google Advanced Search etc (what fields should be in Advanced Search?)
 * [more crawl dates] instead of just [more]
 * Automatically limit to before seven-day embargo
 * Personal collections a la sounds.bl.uk etc.
 * Drop/clarify search/browse functionality.
-* More sorting options? Alphanumeric, crawl date.
+* More sorting options? Alphanumeric, crawl date (added title|content|crawl date|domain|score sorting)
 * Browse, e.g. dates URL ???
 * FAQ: Why is it all so new!? (hint changed items)
 * Normalise by number of requests? i.e. attempt to compensate for crawl config?
