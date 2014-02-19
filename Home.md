@@ -18,5 +18,4 @@ This is a Play Framework application, largely written in Java.
 
 * [[Getting Started]]
 * [[Specification]]
-    * [[Faceted Search UI]]
 
