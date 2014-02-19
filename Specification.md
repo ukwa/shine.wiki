@@ -29,7 +29,7 @@ To ease query construction, the idea is to have an 'Advanced Search' page that h
     * Match type should be things like 'contain all of' i.e. 'AND', 'contains any of' i.e. 'OR', 'exact match' i.e. 'phrase search'. c.f. the [UKWA Search Help][1]
     * Allow other field/value combinations to be added? Complex, see note below.
 * Resources containing both terms: TEXT FIELD, TEXT FIELD, PROXIMITY (optional)
-    * To support phrase proximity search, as outlined [in the UKW Search Help][1]
+    * To support phrase proximity search, as outlined [in the UKWA Search Help][1]
     * If there is no PROXIMITY, then this is just an AND query.
     * If there is a PROXIMITY, then this should implement the appropriate query syntax.
 * Date the resources were crawled: DATE RANGE
