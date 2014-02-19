@@ -5,7 +5,6 @@ Similar to [the current AADDA Search view](http://www.webarchive.org.uk/aadda-di
 
 ![Faceted Search UI](https://raw.github.com/wiki/ukwa/shine/sketches/faceted-search-v1.jpg)
 
-Actions
 * Main Result Column
     * Reset should be joined to Search in the query bar and should only reset the query, not the facets.
     * The 'Sort By' drop down should include all value combinations as individual items. 'Crawl Date Ascending, Crawl Date Descending, Sentiment Ascending Sentiment Descending, ...'
@@ -23,7 +22,7 @@ Actions
 
 ### Advanced Search UI ###
 
-To easy query construction, the idea is to have an 'Advanced Search' page that helps you construct a more complex query, and drops you into the Faceted Search UI with those query terms. Wherever possible, all Advanced Search fields should use AJAX background queries to auto-suggest valid values. The Advanced Search fields are:
+To ease query construction, the idea is to have an 'Advanced Search' page that helps you construct a more complex query, and drops you into the Faceted Search UI with those query terms. Wherever possible, all Advanced Search fields should use AJAX background queries to auto-suggest valid values. The Advanced Search fields are:
 
 * Resource [FIELD]s containing the term: TEXT FIELD, MATCH TYPE
     * Allow individual fields to be searched, including a 'full text' option.
