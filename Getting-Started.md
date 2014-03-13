@@ -6,4 +6,4 @@
  * `$ play run`
  * http://localhost:9000 in the browser
  * Demo site can be found at http://192.168.45.220/
- * '$ play test' to run integration tests
+ * `$ play test` to run integration tests
