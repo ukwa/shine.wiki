@@ -5,3 +5,5 @@
  * Then configure this project to point at the solr server - check shine/conf/application.conf points to `host = "http://localhost:8080/discovery/`
  * `$ play run`
  * http://localhost:9000 in the browser
+ * Demo site can be found at http://192.168.45.220/
+ * '$ play test' to run integration tests
