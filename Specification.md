@@ -59,6 +59,7 @@ The search UI should be built with this in mind, and offer a number of normalisa
 
 c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
 
+
 Ideas
 -----
 * OpenSearch support
@@ -78,6 +79,25 @@ Ideas
 * Normalise by number of requests? i.e. attempt to compensate for crawl config?
 * Mouse-over provenance information in Wayback? Documentary context/annotations?
 * Implement using standard annotation tools?
+
+
+Norm
+----
+Just a note to address the awkward issue of normalisation of trends. When looking at formats, it was difficult to fully correct for the biases due to the way in which the collection changes size, i.e. a growing internet, versus changes/variations in crawling activity. The most reliable baseline I found was to compute trends relative to the number of HTML documents, but how best to correct for these biases is an open question, I think.
+
+The search UI should be built with this in mind, and offer a number of normalisation options, not just absolute or relative number of matches per year.
+
+c.f. http://www.webarchive.org.uk/aadda-discovery/browse?f[0]=content_type_norm%3A%22html%22 
+
+#### Biases
+
+The uncrawlable, and the uncrawled.
+
+Thanks Peter for confirming that 2009 is in many respects a blip year and for suggesting using the html stats as a base comparator.  Martin you are right to identify that in the figures for both overall yearly numbers and html numbers there is a significant drop in the two years of 2005 and 2006 from a peak in 2004 before the numbers go back up in 2007 to roughly what they were in 2004. Although 2009 has another significant drop. I suspect, and Peter may or may not be able to confirm this, that this trend unfortunately has no relation at all with the growing size of the UK registry more generally, but is to do with the way and the amounts of the overall data that was trawled. 
+
+ 
+
+If I am surmising correctly than one cannot make judgements on the increase or decrease in the number of hits of a term such as 'public health' in comparison to the overall increase in sites year on year in the UK registry.  This is a real shame because unless there are ways to 'correct' the AADDA data to compensate for the 'trawling weaknesses' then basic quantitative comparative analysis of the type that you are trying to do Martin cannot be done using the Dark Domain. Sorry for sounding so negative - that is not at all my intention, but I would hate to see incorrect conclusions emerging from a misunderstanding of the data and any analysis of it.
 
 ### Concordance Views ###
 
