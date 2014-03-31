@@ -10,38 +10,46 @@ Similar to [the current AADDA Search view](http://www.webarchive.org.uk/aadda-di
     * The 'Sort By' drop down should include all value combinations as individual items. 'Crawl Date Ascending, Crawl Date Descending, Sentiment Ascending Sentiment Descending, ...'
     * The paging must limit the depth to which we allow the user to descend, as otherwise Solr starts to fall over. The Pager should only show ten page numbers at once, and should only allow 50 pages to be viewed. On the last page of results, you should instead get a warning that you can't page any deeper.
 * Facet Column
-    * This should not use the current accordion markup, and should behave more like Amazon.
+    * This should not use the current accordion markup, and should behave more like LinkedIn (see below).
     * The default facets should turn up and show the five most popular facet values by default. Via configuration, it should be possible to decide to sort facets by value or by count, and to decide how many to show by default.
     * Clicking on 'Show More' should slide out to reveal more facet values, up to some per-facet configurable limit.
     * Clicking on 'Add' should bring up a little search box that lets you search for facet values to add to the list (by clicking on the tick mark)
-    * All listed facets can be used to include or exclude results. i.e. (+) means include results matching this facet, and (-) means exclude results with this facet.
-    * Multiple facets already work as follows - all (+) facets are combined as OR, and all (-) facets are combined as AND. i.e. it's either 'include results with facet values X OR Y OR Z' or it's 'exclude results where the facet values are NOT( X AND Y AND Z)'.
-    * It makes no sense to combined include/exclude modes and therefore, if you click on the (+), then all the (-) should disappear for that facet, and vice versa.
+    * All listed facets can be used to limit results. i.e. a ticked checkbox means include results matching this facet.
+    * Multiple facets already work as follows - all (tick) facets are combined as OR.
+    * We should also allow a selection to be inverted, instead of presenting both inclusion and exclusion checkboxes. Clicking this would flip from 'include results with facet values X OR Y OR Z' to 'exclude results where the facet values are NOT( X AND Y AND Z)' or back again..
     * The dropdown button at the bottom should allow other facets of potential interest to be selected from a menu. This menu should probably have two levels to group similar facets together.
     * There should be a 'reset all facets' button near the bottom (omitted from drawing).
 
-### Advanced Search UI ###
 
-To ease query construction, the idea is to have an 'Advanced Search' page that helps you construct a more complex query, and drops you into the Faceted Search UI with those query terms. Wherever possible, all Advanced Search fields should use AJAX background queries to auto-suggest valid values. The Advanced Search fields are:
+![LinkedIn search before clicking +Add](https://raw.github.com/wiki/ukwa/shine/sketches/LinkedIn-Search-1.png)
 
-* Resource [FIELD]s containing the term: TEXT FIELD, MATCH TYPE
-    * Allow individual fields to be searched, including a 'full text' option.
-    * Match type should be things like 'contain all of' i.e. 'AND', 'contains any of' i.e. 'OR', 'exact match' i.e. 'phrase search'. c.f. the [UKWA Search Help][1]
-    * Allow other field/value combinations to be added? Complex, see note below.
-* Resources containing both terms: TEXT FIELD, TEXT FIELD, PROXIMITY (optional)
-    * To support phrase proximity search, as outlined [in the UKWA Search Help][1]
-    * If there is no PROXIMITY, then this is just an AND query.
-    * If there is a PROXIMITY, then this should implement the appropriate query syntax.
-* Date the resources were crawled: DATE RANGE
-    * This should select a date range for the crawl_date or crawl_dates field (configurable).
-* Date the resources were *first* crawled: DATE RANGE
-    * This should select a date range for the crawl_date field - only enabled if the previous field is configured to use 'crawl_dates'.
-* Resources hosted on: TEXT FIELD
-    * The text-field should match the values in the 'host', 'domain' or 'public_suffix' fields.
-* Resources that link to: TEXT FIELD
-    * The text-field should match the values in the 'url', 'host', 'domain' or 'public_suffix' fields.
+![LinkedIn search after clicking +Add](https://raw.github.com/wiki/ukwa/shine/sketches/LinkedIn-Search-2.png)
 
-Ideally, this would be as some kind of query builder, allowing multiple queries of each type, with various degrees of AND/OR operators on top. This would not be compatible with the Faceted Search UI so would need it's own results page. This it probably too complex for the first iteration.
+
+Advanced Search UI
+------------------
+
+To ease query construction, the idea is to have an 'Advanced Search' page that helps you construct a more complex query, and drops you into the Faceted Search UI with those query terms. Wherever possible, all Advanced Search fields should use AJAX background queries to auto-suggest valid values. The initial suggestion for the Advanced Search fields are (based on user feedback):
+
+* Full text
+* Website Title
+* Page Title
+* Name (personal and corporate)
+* URL
+* File format
+* Collection
+* Crawl date range (this should select a date range for the crawl_date or crawl_dates field).
+* Resources hosted on (should match the values in the 'host', 'domain' or 'public_suffix' fields).
+* Resources that link to (should match the values in the 'url', 'host', 'domain' or 'public_suffix' fields).
+
+Each of these fields should be searchable in a number of ways, based on a user-selectable 'match type', These should include (c.f. the [UKWA Search Help][1]):
+
+* 'contain all of' (i.e. 'AND')
+* 'contains any of' (i.e. 'OR') '
+* 'exact match' (i.e. 'phrase search')
+* 'proximity search' (i.e. add another text field and a numeric proximity field - i.e. if there is no proximity, then this is just an AND query, otherwise this should implement the appropriate query syntax).
+
+This should be as some kind of query builder, allowing multiple queries of each type, with various degrees of AND/OR operators on top. This may not be compatible with the Faceted Search UI so would probably need it's own results page. 
 
 
 Trend Analysis UI Specification
