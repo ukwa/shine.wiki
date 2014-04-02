@@ -31,8 +31,8 @@ Similar to [the current AADDA Search view](http://www.webarchive.org.uk/aadda-di
 ![LinkedIn search after clicking +Add](https://raw.github.com/wiki/ukwa/shine/sketches/LinkedIn-Search-2.png)
 
 
-Advanced Search UI
-------------------
+Advanced Search
+---------------
 
 To ease query construction, the idea is to have an 'Advanced Search' page that helps you construct a more complex query, and drops you into the Faceted Search UI with those query terms. Wherever possible, all Advanced Search fields should use AJAX background queries to auto-suggest valid values. The initial suggestion for the Advanced Search fields are (based on user feedback):
 
