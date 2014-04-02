@@ -1,5 +1,10 @@
-Faceted Search UI Specification
--------------------------------
+* [Faceted Search](#faceted-search)
+* [Advanced Search](#advanced-search)
+* [Collections View](#collections-view)
+* [Trend Analysis](#trend-analysis)
+
+Faceted Search
+--------------
 
 Similar to [the current AADDA Search view](http://www.webarchive.org.uk/aadda-discovery/search), but also taking Amazon's faceted browsing UI as a guide.
 
@@ -52,8 +57,18 @@ Each of these fields should be searchable in a number of ways, based on a user-s
 This should be as some kind of query builder, allowing multiple queries of each type, with various degrees of AND/OR operators on top. This may not be compatible with the Faceted Search UI so would probably need it's own results page. 
 
 
-Trend Analysis UI Specification
--------------------------------
+Collections View
+----------------
+
+For Solr documents that have the ```collection```/```collections``` fields populated, we wish to provide a user-friendly browser for this content.  We allow an arbitrary hierarchy of collections to be created, so the ```collection``` field is used to reflect the 'top-level' collections that an item belongs to, while the ```collections``` field reflects the leaves of the collections that the item belongs too.
+
+Therefore, our requirement is for a 'browse' tab that exposes the top-level collections. Clicking those collections should allow you to browse the distinct URLs within each, along with any sub-collections. The UI should also offer a way to switch to the faceted search UI with the current collection already selected as a category (i.e. 'search within').
+
+Note that this functionality also depends on the collection-indexing functionality from ```webarchive-discovery``` project, which is currently being refactored into the ```warc-annotation``` component on the 2.0.x development branch.
+
+
+Trend Analysis
+--------------
 
 To extend the ideas sketched out in the [AADDA Explore view](http://www.webarchive.org.uk/aadda-discovery/browse), but to be more visually driven (like the Google Books Ngram Viewer) rather than list-oriented (like the Faceted Search mode).
 
