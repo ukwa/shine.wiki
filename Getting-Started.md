@@ -3,7 +3,7 @@
  * Use the warc-indexer JAR to load test ARCs/WARCs into the server - `$ mvn clean install` `$ java -jar target/warc-indexer-1.1.2-SNAPSHOT-jar-with-dependencies.jar -s http://localhost:8080/ src/test/resources/wikipedia-mona-lisa/flashfrozen-jwat-recompressed.warc.gz`
  * Poke around in Solr built-in UI to check that worked on http://localhost:8080 in a browser
  * Then configure this project to point at the solr server - check shine/conf/application.conf points to `host = "http://localhost:8080/discovery/`
- * In Postgresql - create a user/role named `shine` with a password and create a database named `shine` using the user/role. In `application.conf` set the user to `db.default.user=shine` and `db.default.password=______` to the password you created.
+ * In Postgresql - create a user/role named `shine` with a password of your choice and create a database named `shine` with the user/role. In `application.conf` set the user to `db.default.user=shine` and `db.default.password=______` to the password you created.
  * `$ play run`
  * http://localhost:9000 in the browser
  * Demo site can be found at http://192.168.45.220/
