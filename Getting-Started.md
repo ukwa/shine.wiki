@@ -6,6 +6,6 @@
  * In Postgresql - create a user/role named `shine` with a password of your choice and create a database named `shine` with the user/role. In `application.conf` set the user to `db.default.user=shine` and `db.default.password=______` to the password you created.
  * `$ play run`
  * http://localhost:9000 in the browser
- * Demo site can be found at http://192.168.45.220/
+ * Demo site can be found at http://192.168.45.220/shine
  * `$ play test` to run integration tests
  * `$ target/universal/stage/bin/shine -Dhttp.port=80 -Dhttp.proxyHost=explorer.bl.uk -Dhttp.proxyPort=3127 -Dhttp.port-Dhttp.port -DapplyEvolutions.default=true &` - to apply evolutions SQL scripts
