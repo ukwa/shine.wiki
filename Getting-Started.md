@@ -10,5 +10,7 @@
  * `$ play test` to run integration tests
 
 For deployment:
+ * Checkout from github
+ * Navigate to shine - (play application directory)
  * `$ play clean stage`
  * `$ target/universal/stage/bin/shine -Dhttp.port=80 -Dhttp.proxyHost=explorer.bl.uk -Dhttp.proxyPort=3127 -Dhttp.port-Dhttp.port -DapplyEvolutions.default=true &` - to apply evolutions SQL scripts
