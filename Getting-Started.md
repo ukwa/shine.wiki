@@ -8,4 +8,6 @@
  * http://localhost:9000 in the browser
  * Demo site can be found at http://192.168.45.220/shine
  * `$ play test` to run integration tests
+
+ * `$ play clean stage
  * `$ target/universal/stage/bin/shine -Dhttp.port=80 -Dhttp.proxyHost=explorer.bl.uk -Dhttp.proxyPort=3127 -Dhttp.port-Dhttp.port -DapplyEvolutions.default=true &` - to apply evolutions SQL scripts
