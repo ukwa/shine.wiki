@@ -30,7 +30,7 @@ In `shine/conf/application.conf` set the user to `db.default.user=shine` and `db
  * Checkout from github
  * Navigate to shine - (play application directory)
  * `$ play clean stage`
- * `$ target/universal/stage/bin/shine -Dhttp.port=80 -Dhttp.proxyHost=explorer.bl.uk -Dhttp.proxyPort=3127 -Dhttp.port-Dhttp.port -DapplyEvolutions.default=true &` - to apply evolutions SQL scripts
+ * `$ target/universal/stage/bin/shine -Dhttp.port=80 -Dhttp.proxyHost=explorer.bl.uk -Dhttp.proxyPort=3127 -DapplyEvolutions.default=true &` - to apply evolutions SQL scripts
 
  * port=9000 is the outside service
  * port=80 is the above demo site at http://192.168.45.220/shine
